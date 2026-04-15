@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>EMS - Login</title>
+    <style>
+        body { font-family: Arial; display: flex; justify-content: center; margin-top: 50px; }
+        .login-container { border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 300px; }
+        input { width: 90%; padding: 10px; margin: 10px 0; }
+        button { width: 100%; padding: 10px; background-color: #007bff; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h2>Employee Login</h2>
+        <form action="LoginServlet" method="post">
+            <label>Email Address:</label>
+            <input type="email" name="email" required placeholder="email@ems.com">
+            
+            <label>Password:</label>
+            <input type="password" name="password" required placeholder="Enter password">
+            
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</body>
+</html>
